@@ -1,0 +1,9 @@
+# Data files
+data/hour.csv
+
+# IDE
+.idea/
+
+# Python
+__pycache__/
+*.pyc
